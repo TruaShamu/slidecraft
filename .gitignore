@@ -1,0 +1,26 @@
+node_modules/
+.venv/
+
+# Anthropic skills (install via: npx @anthropic-ai/sk install pptx frontend-slides theme-factory pdf-assets)
+.skills/pptx/
+.skills/frontend-slides/
+.skills/theme-factory/
+.skills/pdf-assets/
+
+# Working files (generated per-deck, not committed)
+_source.md
+_facts.md
+_facts_html.md
+_story.md
+_content.md
+_content_html.md
+_render.js
+_render.cjs
+_pdf_assets/
+preferences.md
+lessons.md
+
+# Output decks (user downloads these, not committed)
+output/
+*.pptx
+starvector-lecture.html
